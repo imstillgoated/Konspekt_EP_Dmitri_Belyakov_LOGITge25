@@ -1,0 +1,2 @@
+# Konspekt_EP_Dmitri_Belyakov_LOGITge25
+programmeerimiste aluste komplekt
